@@ -1,0 +1,14 @@
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #14181e;
+}
+
+button,
+input {
+  touch-action: manipulation;
+}
